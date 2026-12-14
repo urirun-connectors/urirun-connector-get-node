@@ -1,0 +1,5 @@
+# wellmanifest.registry/toon@1 projection=GET_NODE_ROUTES_V1 schema=wellmanifest.registry/connectors/v1
+entries[3]{id,uri,source_kind,effects}:
+  node://get/installer/query/script,node://get/installer/query/script,connector,read
+  node://host/doctor/query/report,node://host/doctor/query/report,connector,read
+  node://host/runtime/query/health,node://host/runtime/query/health,connector,read
