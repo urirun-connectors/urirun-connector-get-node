@@ -1,0 +1,50 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:d8255a5cef8bf413eb935ba70456f306bedfbd7be8e7ad7f6601eb7d79d03f42",
+      "effects": [
+        "read"
+      ],
+      "id": "node://get/installer/query/script",
+      "scheme": "node",
+      "source_id": "GET_NODE_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_get_node/connector.manifest.json",
+      "uri": "node://get/installer/query/script"
+    },
+    {
+      "content_sha256": "sha256:d8255a5cef8bf413eb935ba70456f306bedfbd7be8e7ad7f6601eb7d79d03f42",
+      "effects": [
+        "read"
+      ],
+      "id": "node://host/doctor/query/report",
+      "scheme": "node",
+      "source_id": "GET_NODE_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_get_node/connector.manifest.json",
+      "uri": "node://host/doctor/query/report"
+    },
+    {
+      "content_sha256": "sha256:d8255a5cef8bf413eb935ba70456f306bedfbd7be8e7ad7f6601eb7d79d03f42",
+      "effects": [
+        "read"
+      ],
+      "id": "node://host/runtime/query/health",
+      "scheme": "node",
+      "source_id": "GET_NODE_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_get_node/connector.manifest.json",
+      "uri": "node://host/runtime/query/health"
+    }
+  ],
+  "entry_count": 3,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "GET_NODE_ROUTES_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "urirun_connector_get_node/connector.registry.policy",
+  "spec_sha256": "sha256:a461846edb85711dfb7c5b5041da449fcfa705e48cb907da8f4c1786a9071889",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}
